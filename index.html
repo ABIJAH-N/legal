@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scalixs Pro - Documents légaux</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #3498db 0%, #2c3e50 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .link-box {
+            background: #f8f9fa;
+            padding: 25px;
+            margin: 20px 0;
+            border-radius: 10px;
+            border-left: 5px solid #3498db;
+            transition: all 0.3s ease;
+        }
+        
+        .link-box:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(52, 152, 219, 0.2);
+        }
+        
+        .link-box h2 {
+            color: #3498db;
+            font-size: 1.5em;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .link-box .icon {
+            font-size: 1.8em;
+            margin-right: 15px;
+        }
+        
+        .link-box p {
+            color: #555;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+        
+        .link-box a {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .link-box a:hover {
+            background: #f39c12;
+            transform: scale(1.05);
+        }
+        
+        .footer {
+            background: #2c3e50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .footer a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            color: #f39c12;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px 15px;
+            }
+            
+            .link-box {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📄 Scalixs Pro</h1>
+            <p>Documents légaux et informations importantes</p>
+        </div>
+
+        <div class="content">
+            <div class="link-box">
+                <h2><span class="icon">🔒</span>Politique de confidentialité</h2>
+                <p>Découvrez comment nous collectons, utilisons et protégeons vos données personnelles sur Scalixs Pro.</p>
+                <a href="privacy-policy.html">→ Lire la politique de confidentialité</a>
+            </div>
+
+            <div class="link-box">
+                <h2><span class="icon">📋</span>Conditions d'utilisation</h2>
+                <p>Consultez les règles et conditions générales d'utilisation de l'application Scalixs Pro.</p>
+                <a href="terms-of-service.html">→ Lire les conditions d'utilisation</a>
+            </div>
+
+            <div class="link-box">
+                <h2><span class="icon">🗑️</span>Suppression de compte</h2>
+                <p>Instructions complètes pour supprimer votre compte et toutes vos données de manière permanente.</p>
+                <a href="account-deletion.html">→ Supprimer mon compte</a>
+            </div>
+
+            <div class="link-box">
+                <h2><span class="icon">📊</span>Déclaration de confidentialité</h2>
+                <p>Résumé des données collectées et partagées sur Scalixs Pro (Google Play Store).</p>
+                <a href="data-safety.html">→ Voir la déclaration</a>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Scalixs Pro - Scalixs SARL</strong></p>
+            <p>Application 100% camerounaise 🇨🇲</p>
+            <p style="margin-top: 15px;">
+                📧 Email : <a href="mailto:support@scalixs.cm">support@scalixs.cm</a><br>
+                🌐 Site web : <a href="https://scalixs.cm">www.scalixs.cm</a>
+            </p>
+            <p style="margin-top: 20px; font-size: 0.9em; opacity: 0.8;">
+                © 2025 Scalixs SARL. Tous droits réservés.
+            </p>
+        </div>
+    </div>
+</body>
+</html>
